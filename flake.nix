@@ -75,6 +75,10 @@
               yamlfmt.enable = true;
               jsonfmt.enable = true;
             };
+            settings.formatter.yamlfmt.options = [
+              "-formatter"
+              "retain_line_breaks_single=true"
+            ];
           };
 
           devShells.default = pkgs.mkShell {

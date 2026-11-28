@@ -3,6 +3,7 @@ description: Set up Nix environment for GitHub Actions
 inputs:
   cachix-auth-token:
     required: true
+
 runs:
   using: composite
   steps:
