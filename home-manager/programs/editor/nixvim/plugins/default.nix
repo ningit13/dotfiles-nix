@@ -35,6 +35,5 @@
 
   imports = [
     ./mini
-    ./lsp.nix
   ];
 }

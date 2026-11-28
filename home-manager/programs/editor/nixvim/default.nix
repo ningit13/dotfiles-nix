@@ -58,6 +58,7 @@
     imports = [
       ./plugins
       ./keymaps.nix
+      ./lsp.nix
     ];
   };
 }
