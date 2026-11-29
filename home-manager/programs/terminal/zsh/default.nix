@@ -18,7 +18,6 @@
         "fzf"
         "docker"
         "git"
-        "tmux"
       ];
       theme = "my-theme";
     };
