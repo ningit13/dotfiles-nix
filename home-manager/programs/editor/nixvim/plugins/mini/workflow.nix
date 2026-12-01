@@ -22,6 +22,8 @@
             { mode = 'n', keys = '<C-w>' },
             { mode = 'n', keys = 'z' },
             { mode = 'x', keys = 'z' },
+            -- surround
+            { mode = 'n', keys = 's' },
             { mode = 'n', keys = '<C-u>' },
           }
         '';
@@ -51,6 +53,17 @@
 
       git = { };
 
+      jump = { };
+      jump2d = {
+        spotter.__raw = "require('mini.jump2d').builtin_opts.word_start.spotter";
+        view = {
+          dim = true;
+        };
+        allowed_windows = {
+          not_current = false;
+        };
+      };
+
       pick = { };
 
       sessions = {
@@ -69,9 +82,21 @@
     }
     {
       mode = [ "n" ];
-      key = "<C-u>E";
+      key = "<C-u><C-e>";
       action = ":lua MiniFiles.open(vim.api.nvim_buf_get_name(0))<CR>";
       options.desc = "Open directory of current file (in last used state) focused on the file.";
+    }
+    {
+      mode = [ "n" ];
+      key = "<Leader>f";
+      action = ":lua MiniJump2d.start(MiniJump2d.builtin_opts.single_character)<CR>";
+      options.desc = "Jump to single character taken from user input.";
+    }
+    {
+      mode = [ "n" ];
+      key = "<Leader>j";
+      action = ":lua MiniJump2d.start(MiniJump2d.builtin_opts.query)<CR>";
+      options.desc = "Jump to query from user input.";
     }
     {
       mode = [ "n" ];
