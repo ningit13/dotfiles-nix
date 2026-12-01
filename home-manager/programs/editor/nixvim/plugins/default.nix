@@ -38,6 +38,12 @@
     highlight.enable = true;
     indent.enable = true;
   };
+  plugins.treesitter-context = {
+    enable = true;
+    luaConfig.content = ''
+      vim.api.nvim_set_hl(0, "TreesitterContextBottom", { underline = true })
+    '';
+  };
 
   imports = [
     ./mini
