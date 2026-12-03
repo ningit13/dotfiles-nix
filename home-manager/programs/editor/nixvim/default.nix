@@ -31,6 +31,9 @@
       whichwrap = "b,s,l,h,<,>,[,]";
 
       expandtab = true;
+      tabstop = 4;
+      shiftwidth = 4;
+
       cindent = true;
       ignorecase = true;
       completeopt = "menuone,noselect,fuzzy";
