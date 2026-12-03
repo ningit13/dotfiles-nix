@@ -7,6 +7,8 @@
             { mode = 'n', keys = '<Leader>' },
             { mode = 'x', keys = '<Leader>' },
             { mode = 'n', keys = '[' },
+            { mode = 'x', keys = '[' },
+            { mode = 'n', keys = ']' },
             { mode = 'x', keys = ']' },
             { mode = 'i', keys = '<C-x>' },
             { mode = 'n', keys = 'g' },
@@ -24,6 +26,7 @@
             { mode = 'x', keys = 'z' },
             -- surround
             { mode = 'n', keys = 's' },
+            -- navigation
             { mode = 'n', keys = '<C-u>' },
           }
         '';
@@ -115,6 +118,12 @@
       key = "<C-u><C-g>";
       action = ":lua MiniPick.builtin.grep_live()<CR>";
       options.desc = "Pick from pattern matches with live feedback.";
+    }
+    {
+      mode = [ "n" ];
+      key = "<Leader>sl";
+      action = ":lua MiniSessions.select()<CR>";
+      options.desc = "Select session interactively and perform action.";
     }
   ];
 }
