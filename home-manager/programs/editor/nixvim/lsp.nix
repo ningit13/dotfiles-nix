@@ -17,6 +17,10 @@
           "https://www.schemastore.org/github-action.json" = ".github/actions/*";
         };
       };
+
+      pyright = {
+        enable = true;
+      };
     };
   };
 }
