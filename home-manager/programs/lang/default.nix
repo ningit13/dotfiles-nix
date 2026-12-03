@@ -2,5 +2,6 @@
   imports = [
     ./cargo
     ./nodejs
+    ./python
   ];
 }

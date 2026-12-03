@@ -64,7 +64,7 @@ home-manager/
     editor/
       nixvim/                          # Neovim via nixvim (common/, lsp/, plugins/)
       vscode/                          # VS Code config
-    lang/                              # Language toolchains (cargo, nodejs)
+    lang/                              # Language toolchains (cargo, nodejs, python)
     terminal/                          # Terminal emulators, multiplexers and shell (ghostty, herdr, herdr-core, zsh)
     vcs/                               # Version control tools (gh, git, lazygit, ydiff)
     wm/                                # Wayland desktop session (niri, fuzzel, waybar, mako, kanshi, swayidle, swaylock, swayosd, awww, cliphist, wl-clipboard, networkmanager_dmenu, playerctl, pointer-cursor, polkit); Linux-only
