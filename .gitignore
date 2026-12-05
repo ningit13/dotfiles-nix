@@ -7,3 +7,7 @@ result-*
 
 # Ignore automatically generated pre-commit output
 .pre-commit-config.yaml
+
+# Ignore Python bytecode cache
+__pycache__/
+*.py[cod]
