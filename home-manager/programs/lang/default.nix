@@ -1,7 +1,7 @@
 {
   imports = [
-    ./cargo
     ./nodejs
     ./python
+    ./rust
   ];
 }
