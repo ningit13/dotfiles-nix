@@ -50,6 +50,8 @@
         };
       };
 
+      extra = { };
+
       files = {
         windows.preview = true;
       };
