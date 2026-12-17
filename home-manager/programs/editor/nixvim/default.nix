@@ -38,6 +38,9 @@
       ignorecase = true;
       completeopt = "menuone,noselect,fuzzy";
 
+      winborder = "single";
+      pumborder = "single";
+
       # Disable swap files and enable undo files for persistent undo history
       swapfile = false;
       undofile = true;
@@ -46,6 +49,9 @@
 
     extraConfigLua = ''
       vim.api.nvim_set_hl(0, "WinSeparator", { fg = "#613d3d" })
+
+      local pmenu = vim.api.nvim_get_hl(0, { name = "Pmenu", link = false })
+      vim.api.nvim_set_hl(0, "PmenuBorder", { fg = "#18606e", bg = pmenu.bg })
 
       vim.diagnostic.config({
         jump = {
