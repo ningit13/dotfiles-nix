@@ -76,6 +76,22 @@
         file = "";
       };
     };
+
+    luaConfig.post = ''
+      MiniPick.registry.buffers = function(local_opts)
+        local wipeout_cur = function()
+          vim.api.nvim_buf_delete(MiniPick.get_picker_matches().current.bufnr, {})
+        end
+
+        local buffer_mappings = {
+          wipeout = {
+            char = '<C-d>',
+            func = wipeout_cur
+          },
+        }
+        return MiniPick.builtin.buffers(local_opts, { mappings = buffer_mappings })
+      end
+    '';
   };
 
   keymaps = [
@@ -106,19 +122,19 @@
     {
       mode = [ "n" ];
       key = "<C-u><C-u>";
-      action = ":lua MiniPick.builtin.files({ tool = 'git' })<CR>";
+      action = "<CMD>Pick files tool='git'<CR>";
       options.desc = "List all files recursively. { tool = 'git' }";
     }
     {
       mode = [ "n" ];
       key = "<C-u><C-b>";
-      action = ":lua MiniPick.builtin.buffers()<CR>";
+      action = "<CMD>Pick buffers<CR>";
       options.desc = "Pick from buffers.";
     }
     {
       mode = [ "n" ];
       key = "<C-u><C-g>";
-      action = ":lua MiniPick.builtin.grep_live()<CR>";
+      action = "<CMD>Pick grep_live<CR>";
       options.desc = "Pick from pattern matches with live feedback.";
     }
     {
