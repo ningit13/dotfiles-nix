@@ -1,6 +1,6 @@
-{ ... }:
 {
   imports = [
+    ./editorconfig
     ./home
     ./xdg
   ];
