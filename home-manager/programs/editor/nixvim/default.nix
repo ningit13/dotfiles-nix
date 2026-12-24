@@ -64,6 +64,26 @@
       })
     '';
 
+    highlight = {
+      YankPut = {
+        bg = "#194d33";
+      };
+    };
+
+    autoCmd = [
+      # Highlight the yanked text
+      {
+        event = [
+          "TextYankPost"
+        ];
+        callback.__raw = ''
+          function()
+            vim.hl.on_yank({ higroup = 'YankPut', timeout = 500 })
+          end
+        '';
+      }
+    ];
+
     imports = [
       ./plugins
       ./keymaps.nix
