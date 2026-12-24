@@ -1,32 +1,41 @@
 {
-  plugins.indent-blankline = {
-    enable = true;
-    settings = {
-      indent.char = "▏";
+  plugins = {
+    indent-blankline = {
+      enable = true;
+      settings = {
+        indent.char = "▏";
+      };
     };
-  };
 
-  plugins.lazygit = {
-    enable = true;
-    settings = {
-      floating_window_winblend = 10;
+    lazygit = {
+      enable = true;
+      settings = {
+        floating_window_winblend = 10;
+      };
     };
-  };
 
-  plugins.markview = {
-    enable = true;
-  };
+    markview = {
+      enable = true;
+    };
 
-  plugins.treesitter = {
-    enable = true;
-    highlight.enable = true;
-    indent.enable = true;
-  };
-  plugins.treesitter-context = {
-    enable = true;
-    luaConfig.content = ''
-      vim.api.nvim_set_hl(0, "TreesitterContextBottom", { underline = true })
-    '';
+    quicker = {
+      enable = true;
+      settings = {
+        edit.enabled = true;
+      };
+    };
+
+    treesitter = {
+      enable = true;
+      highlight.enable = true;
+      indent.enable = true;
+    };
+    treesitter-context = {
+      enable = true;
+      luaConfig.content = ''
+        vim.api.nvim_set_hl(0, "TreesitterContextBottom", { underline = true })
+      '';
+    };
   };
 
   keymaps = [

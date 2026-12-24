@@ -91,6 +91,22 @@
         }
         return MiniPick.builtin.buffers(local_opts, { mappings = buffer_mappings })
       end
+
+      MiniPick.registry.grep_live = function(local_opts)
+        local open_qf = function()
+          local list = MiniPick.get_picker_items()
+          MiniPick.stop()
+          MiniPick.default_choose_marked(list)
+        end
+
+        local grep_live_mappings = {
+          open_quickfix = {
+            char = '<C-q>',
+            func = open_qf
+          },
+        }
+        return MiniPick.builtin.grep_live(local_opts, { mappings = grep_live_mappings })
+      end
     '';
   };
 
