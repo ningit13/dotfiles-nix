@@ -223,11 +223,11 @@
         "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1797166713,
-        "narHash": "sha256-mKgNeNz6aIxELIeapuij/H1Kaqm2L+XBU4T37Y6129Q=",
+        "lastModified": 1798437611,
+        "narHash": "sha256-FSa99ZvicA6EueFzT5nnWkmFMQiUzyeXcZm3Fty4q9s=",
         "owner": "nix-community",
         "repo": "nix4vscode",
-        "rev": "f7365250c1bf3bc83847bc5da7f8a8651e05fa53",
+        "rev": "d0d77d24189708f44d3b1a5fcdf9c092c0be39ee",
         "type": "github"
       },
       "original": {
